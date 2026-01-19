@@ -1,0 +1,86 @@
+[
+    {
+        "Region":"Vizianagaram, Andhra Pradesh",
+        "Issue":"High Enrolment Growth Rate (>20% WoW)",
+        "Recommendation":"Deploy additional mobile enrolment units or open temporary center.",
+        "Priority":"High"
+    },
+    {
+        "Region":"Barpeta, Assam",
+        "Issue":"High Enrolment Growth Rate (>20% WoW)",
+        "Recommendation":"Deploy additional mobile enrolment units or open temporary center.",
+        "Priority":"High"
+    },
+    {
+        "Region":"Darrang, Assam",
+        "Issue":"High Enrolment Growth Rate (>20% WoW)",
+        "Recommendation":"Deploy additional mobile enrolment units or open temporary center.",
+        "Priority":"High"
+    },
+    {
+        "Region":"Dhubri, Assam",
+        "Issue":"High Enrolment Growth Rate (>20% WoW)",
+        "Recommendation":"Deploy additional mobile enrolment units or open temporary center.",
+        "Priority":"High"
+    },
+    {
+        "Region":"Chittoor, Andhra Pradesh",
+        "Issue":"High Biometric Update Volume",
+        "Recommendation":"Ensure biometric devices are calibrated and backup devices are available.",
+        "Priority":"Medium"
+    },
+    {
+        "Region":"East Godavari, Andhra Pradesh",
+        "Issue":"High Biometric Update Volume",
+        "Recommendation":"Ensure biometric devices are calibrated and backup devices are available.",
+        "Priority":"Medium"
+    },
+    {
+        "Region":"Guntur, Andhra Pradesh",
+        "Issue":"High Biometric Update Volume",
+        "Recommendation":"Ensure biometric devices are calibrated and backup devices are available.",
+        "Priority":"Medium"
+    },
+    {
+        "Region":"Krishna, Andhra Pradesh",
+        "Issue":"High Biometric Update Volume",
+        "Recommendation":"Ensure biometric devices are calibrated and backup devices are available.",
+        "Priority":"Medium"
+    },
+    {
+        "Region":"Kurnool, Andhra Pradesh",
+        "Issue":"High Biometric Update Volume",
+        "Recommendation":"Ensure biometric devices are calibrated and backup devices are available.",
+        "Priority":"Medium"
+    },
+    {
+        "Region":"Prakasam, Andhra Pradesh",
+        "Issue":"High Biometric Update Volume",
+        "Recommendation":"Ensure biometric devices are calibrated and backup devices are available.",
+        "Priority":"Medium"
+    },
+    {
+        "Region":"Srikakulam, Andhra Pradesh",
+        "Issue":"High Biometric Update Volume",
+        "Recommendation":"Ensure biometric devices are calibrated and backup devices are available.",
+        "Priority":"Medium"
+    },
+    {
+        "Region":"Visakhapatnam, Andhra Pradesh",
+        "Issue":"High Biometric Update Volume",
+        "Recommendation":"Ensure biometric devices are calibrated and backup devices are available.",
+        "Priority":"Medium"
+    },
+    {
+        "Region":"West Godavari, Andhra Pradesh",
+        "Issue":"High Biometric Update Volume",
+        "Recommendation":"Ensure biometric devices are calibrated and backup devices are available.",
+        "Priority":"Medium"
+    },
+    {
+        "Region":"Barpeta, Assam",
+        "Issue":"High Biometric Update Volume",
+        "Recommendation":"Ensure biometric devices are calibrated and backup devices are available.",
+        "Priority":"Medium"
+    }
+]
